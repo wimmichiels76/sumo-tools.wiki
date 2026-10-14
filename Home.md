@@ -13,6 +13,12 @@ Browsertools voor SUMO-microsimulatie. Alles draait in je browser: bestanden wor
 | [[SUMO Network Link Manager]] | Twee netwerken vergelijken en wijzigingen overnemen naar een doelnetwerk. |
 | [[SUMO Decal Generator]] | Achtergrond voor sumo-gui: luchtfoto of OSM-kaart als decals. |
 
+**Andere tools**
+
+| Tool | Waarvoor |
+|---|---|
+| [[Masterplan Designer]] | Masterplan schetsen met programma, 3D, ruimtebalans, verkeersgeneratie, parkeren en kostenraming. |
+
 ## Algemeen
 
 - **Browser:** gebruik **Chrome of Edge**. Alleen die laten een tool rechtstreeks in een projectmap lezen en schrijven. In andere browsers werk je met uploaden en downloaden.
