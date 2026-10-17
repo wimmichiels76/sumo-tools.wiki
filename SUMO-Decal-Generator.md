@@ -21,7 +21,7 @@ Maakt een achtergrond voor sumo-gui (decals): de tool haalt zelf een luchtfoto o
 4. **Generate background decals.**
 5. **Save to background/ folder** en kies je projectmap (of meteen `background/`). De beelden en `viewsettings.xml` komen daar terecht. Een bestaande `viewsettings.xml` blijft behouden; alleen het decals-blok wordt vervangen.
 
-Koppel `background/viewsettings.xml` in je `.sumocfg` als **gui-settings-file** (zie [[SUMO Simulation Manager]], tab 3).
+Koppel `background/viewsettings.xml` in je `.sumocfg` als **gui-settings-file** (zie [[SUMO Simulation Manager]], tab 4).
 
 ## Eigen beeld plaatsen
 

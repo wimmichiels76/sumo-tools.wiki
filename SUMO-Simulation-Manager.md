@@ -1,6 +1,6 @@
 # SUMO Simulation Manager
 
-Begeleidt een SUMO-studie van projectmap tot rapport: verkeersvraag (OD-matrices → `.rou.xml`), configuraties (`.sumocfg`), run-scripts met seeds en schaalfactoren, en een rapport uit de resultaten.
+Begeleidt een SUMO-studie van projectmap tot rapport: verkeersvraag (OD-matrices → `.rou.xml`), buslijnen, configuraties (`.sumocfg`), run-scripts met seeds en schaalfactoren, en een rapport uit de resultaten.
 
 **Openen:** https://wimmichiels76.github.io/sumo-tools/SUMO_Simulation_Manager.html
 
@@ -22,17 +22,29 @@ Begeleidt een SUMO-studie van projectmap tot rapport: verkeersvraag (OD-matrices
 - **Genereren:** kies matrix, periode en vertrekpatroon, en sla op in `traffic/`. SUMO routeert zelf, duarouter is niet nodig.
 - Een bestaande `.rou.xml` kun je terug inladen om aan te passen.
 
-### 3 · Config & output
+### 3 · Openbaar vervoer
+Buslijnen opbouwen als `<flow>`'s die van halte naar halte rijden.
+- **Netwerk & haltes:** laad de `.net.xml` en een `.add.xml` met de haltes (`<busStop>`), uit `network/` of `config/` of via **Bestand kiezen**. Haltes uit OpenStreetMap maak je met `netconvert … --ptstop-output haltes.add.xml`; zelf tekenen kan in netedit.
+- **Lijnen uit OSM:** heb je met `--ptline-output` ook een `ptlines.xml` gemaakt, dan zet **Lijnen uit OSM importeren** de bus- en tramlijnen meteen klaar (haltes in volgorde, frequentie uit OSM).
+- **OV-voertuigtypes:** standaard een bus (12 m) en een gelede bus (18 m); lengte, snelheid en capaciteit zijn aan te passen.
+- **Lijn opbouwen:** **+ Lijn**, vul lijnnummer, richting, kleur en voertuigtype in, het eerste vertrek en het einde van de dienst (in seconden simulatietijd) en de frequentie (om de … minuten). Voeg haltes toe in volgorde: kies ze uit de lijst of **klik ze aan op de kaart**. Per halte stel je de halteertijd in.
+- **Controle:** de tool kijkt na of elke halte op een rijstrook ligt die het voertuigtype toelaat, en of er een route is tussen opeenvolgende haltes. De route verschijnt op de kaart in de kleur van de lijn; een probleem staat in het oranje.
+- **⇄ Retourrit maken:** maakt de lijn in de andere richting, met de haltes in omgekeerde volgorde en telkens de halte met dezelfde naam aan de overkant. Haltes zonder tegenhanger meldt de tool; die vul je zelf aan.
+- **Begin- en eind-edge** (optioneel): laat de bus al vóór de eerste halte het net op rijden, of na de laatste halte nog verder rijden.
+- **Genereren:** één `<flow>` per lijn met `line`, `period` en een `<stop busStop duration>` per halte. **Naar traffic/** slaat het op (standaard `ov.rou.xml`).
+- Neem in tab 4 **dit routebestand** mee naast de autoroutes, en **de haltes** als additional (`network/*.add.xml` staat in de lijst).
+
+### 4 · Config & output
 - Kies net, routes, additionals en eventueel een **gui-settings-file** (`background/viewsettings.xml`, voor sumo-gui; dit is geen additional).
 - Stel tijd en verwerking in en vink de gewenste output aan.
 - **Config opbouwen** en **Naar config/**. Paden worden relatief geschreven (`../network/` …).
 
-### 4 · Runs
+### 5 · Runs
 - De browser kan SUMO niet starten: deze tab maakt een **run-script** (`.bat` en `.sh`) dat je zelf uitvoert.
 - Geef seeds en schaalfactoren op (bv. `0.8-1.2:0.05`). Het script draait alle combinaties en schrijft de output per run in een eigen map.
 - Optioneel: viewsettings en een script voor stills/GIF's uit sumo-gui.
 
-### 5 · Rapport
+### 6 · Rapport
 - **Outputmap scannen** leest tripinfo- en summary-bestanden in en neemt het gemiddelde over seeds en schalen.
 - Exporteer als **HTML-rapport** (af te drukken als PDF) of **Word (.doc)**.
 

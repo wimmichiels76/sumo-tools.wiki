@@ -7,7 +7,7 @@ Browsertools voor SUMO-microsimulatie. Alles draait in je browser: bestanden wor
 | Tool | Waarvoor |
 |---|---|
 | [[netconvert Batch Generator]] | Een `.bat` (of importoptiebestand voor netedit) maken die van een `.osm` een `.net.xml` bouwt. |
-| [[SUMO Simulation Manager]] | Projectmap opzetten, verkeersvraag en configs genereren, runs scripten en rapporteren. |
+| [[SUMO Simulation Manager]] | Projectmap opzetten, verkeersvraag en buslijnen genereren, configs, runs scripten en rapporteren. |
 | [[SUMO VRI Manager]] | Siemens Cyclon-regelingen inlezen, koppelen aan het net en omzetten naar SUMO-verkeerslichten. |
 | [[SUMO TLS Editor]] | Zelf een verkeerslichtenregeling opbouwen: signaalgroepen, conflicten, standen en SUMO-fasen. |
 | [[SUMO TripInfo Analyzer]] | Tripinfo-output van meerdere scenario's analyseren en vergelijken: reistijd, tijdverlies, voertuigtypes, OD-relaties. |

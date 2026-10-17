@@ -6,7 +6,7 @@ Analyseert de `tripinfo`-output van SUMO en vergelijkt meerdere scenario's naast
 
 ## Wat je nodig hebt
 
-- Een of meer `tripinfo`-bestanden uit je simulaties (`tripinfo_*.xml`), bv. per variant of per seed. Zet in je `.sumocfg` de optie `tripinfo-output` aan (zie [[SUMO Simulation Manager]], tab 3).
+- Een of meer `tripinfo`-bestanden uit je simulaties (`tripinfo_*.xml`), bv. per variant of per seed. Zet in je `.sumocfg` de optie `tripinfo-output` aan (zie [[SUMO Simulation Manager]], tab 4).
 - Een internetverbinding bij het openen (voor de grafiekbibliotheken). De bestanden zelf worden niet geüpload.
 
 ## Werkwijze
