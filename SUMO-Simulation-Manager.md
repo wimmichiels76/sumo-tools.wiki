@@ -18,7 +18,7 @@ Begeleidt een SUMO-studie van projectmap tot rapport: verkeersvraag (OD-matrices
 ### 2 · OD & routes
 - **Zones:** maak per tak een zone en koppel een bron-edge (waar verkeer instroomt) en een bestemmings-edge. **Edges uit .net.xml lezen** helpt bij het kiezen.
 - **OD-matrices:** vul in of importeer als CSV. Meerdere matrices kan (bv. ochtend- en avondspits).
-- **Voertuigtypes:** verdeel elke matrixcel over voertuigtypes (aandelen samen 100 %).
+- **Voertuigtypes:** verdeel elke matrixcel over voertuigtypes (aandelen samen 100 %). Met **kleur** geef je een type een eigen kleur in sumo-gui (`color` op de `<vType>`); met × ga je terug naar de standaardkleur van SUMO.
 - **Genereren:** kies matrix, periode en vertrekpatroon, en sla op in `traffic/`. SUMO routeert zelf, duarouter is niet nodig.
 - Een bestaande `.rou.xml` kun je terug inladen om aan te passen.
 
