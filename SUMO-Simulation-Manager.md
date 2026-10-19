@@ -38,7 +38,7 @@ Buslijnen opbouwen als `<flow>`'s die van halte naar halte rijden.
 
 ### 4 · Config & output
 - Kies net, routes, additionals en eventueel een **gui-settings-file** (`background/viewsettings.xml`, voor sumo-gui; dit is geen additional).
-- Stel tijd en verwerking in en vink de gewenste output aan.
+- Stel tijd en verwerking in en vink de gewenste output aan. Wil je **filelengtes** evalueren, vink dan **queue** aan: SUMO schrijft dan elke 10 s de wachtrij per rijstrook weg (`queue-output`).
 - **Config opbouwen** en **Naar config/**. Paden worden relatief geschreven (`../network/` …).
 
 ### 5 · Runs
@@ -48,6 +48,9 @@ Buslijnen opbouwen als `<flow>`'s die van halte naar halte rijden.
 
 ### 6 · Rapport
 - **Outputmap scannen** leest tripinfo- en summary-bestanden in en neemt het gemiddelde over seeds en schalen.
+- **Filelengtes** (als de queue-output aan stond): per scenario de langste files, met de maximale filelengte (gemiddeld over de seeds en de hoogste in één seed), de gemiddelde filelengte, het deel van de tijd met file en over hoeveel wegvakken de file loopt, plus een kaart. Met meerdere scenario's toont de vergelijking de maximale filelengte per wegvak en het verschil tegenover de referentie (bv. bestaand tegenover een nieuwe ontwikkeling).
+  - Laad het **netwerk** in het rapport: dan rijgt de tool een file die over een kruispunt terugslaat (wegvak ≥ 90 % vol) aan het vorige wegvak, en toont ze de files op de kaart.
+  - ⚠️ bij een file betekent dat ze haar wegvakken volledig vult: ze reikt tot de rand van het net of tot waar de voertuigen het net op rijden. In werkelijkheid is ze dan langer; neem zo nodig meer van het net mee.
 - Exporteer als **HTML-rapport** (af te drukken als PDF) of **Word (.doc)**.
 
 ## Tips
