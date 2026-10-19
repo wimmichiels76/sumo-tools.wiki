@@ -40,7 +40,7 @@ Buslijnen opbouwen als `<flow>`'s die van halte naar halte rijden.
 - **Config opbouwen** en **Naar config/**. Paden worden relatief geschreven (`../network/` …).
 
 ### 5 · Runs
-- De browser kan SUMO niet starten: deze tab maakt een **run-script** (`.bat` en `.sh`) dat je zelf uitvoert.
+- De browser kan SUMO niet starten: deze tab maakt een **run-script** (`.bat` en `.sh`) dat je zelf uitvoert. Zet het in de map `batch/` (dat doet **Naar batch/** vanzelf) of in de projectmap zelf: het script zoekt zelf de map met `config/` en werkt van daaruit.
 - Geef seeds en schaalfactoren op (bv. `0.8-1.2:0.05`). Het script draait alle combinaties en schrijft de output per run in een eigen map.
 - Optioneel: viewsettings en een script voor stills/GIF's uit sumo-gui.
 
