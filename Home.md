@@ -10,6 +10,7 @@ Browsertools voor SUMO-microsimulatie. Alles draait in je browser: bestanden wor
 | [[SUMO Simulation Manager]] | Projectmap opzetten, verkeersvraag en buslijnen genereren, configs, runs scripten en rapporteren. |
 | [[SUMO VRI Manager]] | Siemens Cyclon-regelingen inlezen, koppelen aan het net en omzetten naar SUMO-verkeerslichten. |
 | [[SUMO TLS Editor]] | Zelf een verkeerslichtenregeling opbouwen: signaalgroepen, conflicten, standen en SUMO-fasen. |
+| [[SUMO E1 Detector Linker]] | Eigen E1-lussen leggen en koppelen aan een actuated verkeerslicht (voertuigafhankelijke regeling). |
 | [[SUMO TripInfo Analyzer]] | Tripinfo-output van meerdere scenario's analyseren en vergelijken: reistijd, tijdverlies, voertuigtypes, OD-relaties. |
 | [[SUMO Network Link Manager]] | Twee netwerken vergelijken en wijzigingen overnemen naar een doelnetwerk. |
 | [[SUMO Decal Generator]] | Achtergrond voor sumo-gui: luchtfoto of OSM-kaart als decals. |
